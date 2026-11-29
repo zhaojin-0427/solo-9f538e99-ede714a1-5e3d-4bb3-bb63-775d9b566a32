@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    image: commboard
+    ports:
+      - "8000:8000"
+    environment:
+      COMMBOARD_DATA: /data
+      # 置 "0" 可关闭首次启动生成的演示词板
+      # COMMBOARD_SEED: "0"
+    volumes:
+      - commboard-data:/data
+    restart: unless-stopped
+
+volumes:
+  commboard-data:

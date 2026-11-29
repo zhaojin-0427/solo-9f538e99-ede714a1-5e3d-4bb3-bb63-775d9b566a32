@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>沟通板 · 编辑</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="edit">
+  <header>
+    <h1>编辑词板</h1>
+    <nav><a href="/use">← 返回使用页</a></nav>
+  </header>
+
+  <p class="hint">
+    每张词卡需要一段短 WAV：可以上传新文件，也可以从下拉框复用已有录音（同一段录音可给多张卡共用）。
+    排好后点「发布词板」，使用页会在回到选行、开关松开时自动切换到新版。
+  </p>
+
+  <main id="rows"></main>
+
+  <div class="edit-actions">
+    <button id="add-row" type="button">+ 新增一行</button>
+    <button id="publish" type="button" class="primary">发布词板</button>
+  </div>
+
+  <p id="msg" class="msg"></p>
+
+  <script type="module" src="{{ url_for('static', filename='js/edit-page.js') }}"></script>
+</body>
+</html>

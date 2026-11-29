@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>沟通板 · 使用</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="use">
+  <header>
+    <h1>沟通板</h1>
+    <div id="version" class="version">载入中…</div>
+  </header>
+
+  <div id="status" class="status">载入中…</div>
+
+  <main id="board" class="board"></main>
+
+  <footer>
+    <button id="switch" type="button" class="switch">按住停住 · 松开选定</button>
+    <p class="hint">空格 = 开关：按下停住高亮，松开选定。先选行，再选词。也可直接按住上方按钮。</p>
+    <p class="hint"><a href="/edit">照护者编辑页 →</a></p>
+  </footer>
+
+  <script type="module" src="{{ url_for('static', filename='js/use-page.js') }}"></script>
+</body>
+</html>
